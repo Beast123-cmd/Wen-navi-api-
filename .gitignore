@@ -1,0 +1,55 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# --- Virtual envs ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Environment variables ---
+.env
+.env.*
+!.env.example
+
+# --- Packaging / build ---
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+pip-wheel-metadata/
+*.whl
+
+# --- Caches / tooling ---
+.pytest_cache/
+.mypy_cache/
+.pytype/
+.ruff_cache/
+.coverage
+.coverage.*
+.cache/
+.ipynb_checkpoints/
+
+# --- Test / CI ---
+htmlcov/
+.tox/
+.nox/
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# --- Project-specific ---
+debug/
+debug_*/
+logs/
+*.log
+*.zip
